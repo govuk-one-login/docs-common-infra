@@ -30,7 +30,7 @@ jobs:
           use-installer: true
 
       - name: Set up AWS creds For Pipeline
-        uses: aws-actions/configure-aws-credentials@v6.3.0
+        uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           role-to-assume: ${{ secrets.DNS_GHA_ROLE }}
           aws-region: eu-west-2
