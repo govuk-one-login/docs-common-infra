@@ -24,13 +24,10 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python 3.8
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.8"
-
       - name: Set up SAM cli
         uses: aws-actions/setup-sam@v3
+        with:
+          use-installer: true
 
       - name: Set up AWS creds For Pipeline
         uses: aws-actions/configure-aws-credentials@v6.3.0
