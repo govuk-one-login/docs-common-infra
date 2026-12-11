@@ -4,9 +4,7 @@ on:
   push:
     branches:
       - main
-    paths:
-      - cloudformation/docs-waf/*
-      - .github/workflows/docs-waf.yml
+      - REX-1398-python-updated-test
 
 jobs:
   deploy:

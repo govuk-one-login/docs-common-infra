@@ -4,9 +4,7 @@ on:
   push:
     branches:
       - main
-    paths:
-      - cloudformation/dns/*
-      - .github/workflows/dns.yml
+      - REX-1398-python-updated-test
 
 jobs:
   deploy:
