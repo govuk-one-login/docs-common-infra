@@ -26,6 +26,8 @@ jobs:
 
       - name: Set up SAM cli
         uses: aws-actions/setup-sam@v3
+        with:
+          use-installer: true
 
       - name: Set up AWS creds For Pipeline
         uses: aws-actions/configure-aws-credentials@v6.3.0
